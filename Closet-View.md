@@ -1,0 +1,3 @@
+- ClosetView 分为两部分功能，第一部分是analysis，第二部分是itemList
+- analysis部分提供 Closet的配置信息和高阶聚合信息，并提供Closet的配置入口。
+- ItemList展示Closet内的产品列表。
